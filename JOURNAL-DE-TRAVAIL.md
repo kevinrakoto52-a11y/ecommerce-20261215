@@ -34,14 +34,14 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
-| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | | | | |
-| 2 | Table `produit`, liste des produits d'une catégorie | | | | |
-| 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | Tokiniaina|Kevin |terminé | 2.1/2.2|
+| 1 | Table `categorie`, menu issu de la base | Kevin|pdf |en cours | |
+| 2 | Table `produit`, liste des produits d'une catégorie | Tokiniaina| |non fait | |
+| 3 | Fiche produit | Kevin| | non fait| |
+| 4 | Backoffice : ajout et liste |Tokiniaina | | non fait| |
+| 5 | Backoffice : modification |Kevin | | non fait| |
+| 6 | Backoffice : suppression, photos multiples |Tokiniaina | | non fait| |
+| 7 | CRUD catégorie, validations | Kevin| | non fait| |
 
 ---
 
@@ -51,8 +51,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| *Exemple* 15/12/2026 | 08:30 | 09:10 | Prénom NOM | 1 | Création de `categorie`, fonction `liste_categories()`, menu en boucle | `sql/schema.sql`, `app/models/categorie.php`, `app/views/partials/header.php` | `a1b2c3d` | OK |
-| | | | | | | | | |
+| 15/12/2026| 14:47| 15:50| Tokiniaina RAMANANTSOA| 0|Installation FlightPHP, layout, header, footer, chemins `/assets` | app/partials/footer.php et header.php /home.php /layout.php public/index.php|etape 0 | OK |
 | | | | | | | | | |
 | | | | | | | | | |
 
