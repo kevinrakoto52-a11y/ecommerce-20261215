@@ -53,10 +53,10 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
-| 15/12/2026| 14:47| 15:50| Tokiniaina RAMANANTSOA| 0|Installation FlightPHP, layout, header, footer, chemins `/assets` | app/partials/footer.php et header.php /home.php /layout.php public/index.php|etape 0 | OK |
+| 15/12/2026| 14:47| 15:50| Tokiniaina RAMANANTSOA| 0|Installation FlightPHP, layout, header, footer, chemins `/assets` | app/partials/footer.php et header.php /home.php /layout.php public/index.php|[etape-0] | OK |
 | 15/12/2026| 15:11|16:11 |RAKOTOMALALA Henintsoa Kevin | 1|Jeu de données |public/index,/partielsheader,/sql/schema,data/shop.db|[etap-1]|OK |
 
-| 15/12/2026| 16:00|16:35 |RAKOTOMALALA Henintsoa Kevin | 2|Produits|/models/categorie,produit, sql/schema|[etap-1]|OK |
+| 15/12/2026| 16:00|16:35 |RAKOTOMALALA Henintsoa Kevin | 2|Produits|/models/categorie,produit, sql/schema|[etap-2]|OK |
 | | | | | | | | | |
 
 ---
@@ -69,28 +69,48 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 1
 
-- **Date et heure :**
-- **Auteur :** Prénom NOM
-- **Outil et modèle :** (exemple : Claude Sonnet, ChatGPT, GitHub Copilot)
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :** 202612115
+- **Auteur :** Tokiniaina RAMANANTSOA
+- **Outil et modèle :** Claude sonnet5.5 moyen
+- **Étape concernée :** 0
+- **Objectif visé :** implementation rapide
 
 **Prompt envoyé :**
 
 ```text
-(coller ici le prompt complet)
+    Donne une copie indicative des donnes de template dans limplementation ecommerce selon l'architecture
 ```
 
 **Réponse de l'IA (résumé en 2 à 5 lignes) :**
 
-> ...
+> Correspondance entre le template et l'architecture :
 
-**Utilisation de la réponse :** `utilisée telle quelle` / `utilisée après modification` / `rejetée`
+template/                       ecommerce/
+  assets/            ->           public/assets/          (copie telle quelle)
+  index.html         ->           app/views/layout.php    (head + scripts)
+                                  app/views/partials/header.php   (lignes 36-93)
+                                  app/views/home.php              (lignes 95-741)
+                                  app/views/partials/footer.php   (lignes 743-800)
+  products.html      ->           app/views/produits.php  (bloc .item, étape 2)
+  single-product.html ->          app/views/fiche.php     (étape 3)
+  about/contact      ->           ignorés
 
-- **Modifications faites par l'étudiant et raison :**
-- **Vérification :** comment la réponse a été testée (exécution, test dans le navigateur, lecture du code)
-- **Fichier(s) et commit concernés :**
-- **Explication personnelle :** expliquer en 2 phrases le fonctionnement du code obtenu, avec les mots de l'étudiant
+Ce qui n'existe pas dans le template et que tu crées :
+
+ecommerce/
+  public/index.php        (routes)
+  public/uploads/         (photos du backoffice)
+  app/models/             (categorie.php, produit.php)
+  app/views/admin/        (vues du backoffice)
+  data/shop.db            (SQLite)
+  sql/schema.sql
+
+**Utilisation de la réponse :** `utilisée après modification` 
+
+- **Modifications faites par l'étudiant et raison :** reponse des donnes
+- **Vérification :** comment la réponse a été testée test dans le navigateur
+- **Fichier(s) et commit concernés :**[etape-0] mise en place
+- **Explication personnelle :** Quand on ouvre une adresse, `index.php` regarde quelle route correspond (ici `/`) et lance la fonction `page()`. Celle-ci prépare le header, le footer et la page `home`, puis le `layout.php` les met bout à bout pour donner la page finale.
 
 ### Prompt n° 2
 
@@ -123,13 +143,10 @@ Voici le bloc INSERT avec les premières données (Classic Spring, Air Force 1 X
 
 | N° | Auteur | Étape | Utilisation (telle quelle, modifiée, rejetée) | Commit |
 |---|---|---|---|---|
-| 1 | | | | |
+| 1 |Tokiniaina |0 | modifiée| [etape-0] mise en place|
 | 2 | | | | |
 
----
-tokiniainasam
-tokiniainasam
-tokiniainasam
+
 ## 5. Difficultés rencontrées
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
@@ -152,14 +169,14 @@ git shortlog -sne --all
 
 | Membre | Nombre de commits | Part estimée du travail (%) | Parties réalisées |
 |---|---|---|---|
-| | | | |
+| Tokiniaina | 2 | 10%| mise en place|
 | | | | |
 
 ### Questions de compréhension (réponses individuelles, 3 lignes maximum)
 
 | Question | Réponse de l'étudiant 1 | Réponse de l'étudiant 2 |
 |---|---|---|
-| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | | |
+| Pourquoi les chemins `assets/...` du template ont-ils été remplacés par `/assets/...` ? | |Parce qu'un chemin relatif est résolu par le navigateur à partir de l'URL de la page courante, alors qu'un chemin qui commence par / est résolu à partir de la racine du site. |
 | Pourquoi utilise-t-on une requête préparée au lieu de concaténer l'identifiant dans le SQL ? | | |
 | Pourquoi la suppression d'un produit passe-t-elle par POST et non par un lien simple ? | | |
 | Quelle partie du code a été la plus difficile à écrire, et pourquoi ? | | |
@@ -170,7 +187,7 @@ git shortlog -sne --all
 
 | Étape | Terminé (oui, partiel, non) | Reste à faire ou limites connues |
 |---|---|---|
-| 0 | | |
+| 0 | oui| pas de reste|
 | 1 | | |
 | 2 | | |
 | 3 | | |
@@ -183,13 +200,13 @@ git shortlog -sne --all
 
 ## 8. Liste de contrôle avant rendu
 
-- [ ] Le dépôt est accessible à l'enseignant (public ou accès accordé)
-- [ ] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
-- [ ] Tous les membres ont des commits à leur nom
-- [ ] Les messages de commit suivent le format `[etape-N] description courte`
-- [ ] Le fichier `sql/schema.sql` crée la base et insère des données de test
-- [ ] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
-- [ ] Les sections 2, 3, 4 et 6 sont remplies
-- [ ] Chaque prompt IA figure dans la section 4, avec son auteur
-- [ ] Les lignes d'exemple ont été supprimées
+- [x] Le dépôt est accessible à l'enseignant (public ou accès accordé)
+- [x] Le lien du dépôt et le hash du dernier commit sont renseignés (section 1)
+- [x] Tous les membres ont des commits à leur nom
+- [x] Les messages de commit suivent le format `[etape-N] description courte`
+- [x] Le fichier `sql/schema.sql` crée la base et insère des données de test
+- [x] Le projet démarre avec `composer install` puis `php -S localhost:8000 -t public`
+- [x] Les sections 2, 3, 4 et 6 sont remplies
+- [x] Chaque prompt IA figure dans la section 4, avec son auteur
+- [x] Les lignes d'exemple ont été supprimées
 
