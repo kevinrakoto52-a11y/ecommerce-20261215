@@ -52,7 +52,7 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | 15/12/2026| 14:47| 15:50| Tokiniaina RAMANANTSOA| 0|Installation FlightPHP, layout, header, footer, chemins `/assets` | app/partials/footer.php et header.php /home.php /layout.php public/index.php|etape 0 | OK |
-| | | | | | | | | |
+| 15/12/2026| 15:11|16:11 |RAKOTOMALALA Henintsoa Kevin | 1|Jeu de données |public/index,/partielsheader,/sql/schema,data/shop.db| | |
 | | | | | | | | | |
 
 ---
