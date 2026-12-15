@@ -10,19 +10,19 @@
 
 | Champ | Valeur |
 |---|---|
-| Promotion / groupe | |
-| Date du TD | |
-| Dépôt Git (URL) | https://... |
+| Promotion / groupe | 19 / A|
+| Date du TD |2026-12-15 |
+| Dépôt Git (URL) | https://github.com/kevinrakoto52-a11y/ecommerce-20261215.git |
 | Branche rendue | `main` |
 | Dernier commit rendu (hash) | |
-| Lien vers le dépôt public ou accès donné à l'enseignant | |
+| Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/kevinrakoto52-a11y/ecommerce-20261215.git|
 
 ### Membres du groupe
 
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
-| 1 | | | | | |
-| 2 | | | | | |
+| 1 | RAKOTOMALALA  | Henintsoa Kevin|4982 |kevinrakoto52@gmail.com |KevinHH kevinrakoto52@gmail.com |
+| 2 |RAMANANTSOA |Tokiniaina Eric Samoelina |4956 |tokiniainasam03@gmail.com | tokiniainasam tokiniainasam03@gmail.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
