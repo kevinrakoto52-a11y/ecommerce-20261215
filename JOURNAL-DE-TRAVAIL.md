@@ -14,7 +14,9 @@
 | Date du TD |2026-12-15 |
 | Dépôt Git (URL) | https://github.com/kevinrakoto52-a11y/ecommerce-20261215.git |
 | Branche rendue | `main` |
-| Dernier commit rendu (hash) | |
+| Dernier commit rendu (hash) |tokiniainasam
+tokiniainasam
+tokiniainasam |
 | Lien vers le dépôt public ou accès donné à l'enseignant | https://github.com/kevinrakoto52-a11y/ecommerce-20261215.git|
 
 ### Membres du groupe
@@ -22,7 +24,7 @@
 | N° | Nom | Prénom | Numéro d'étudiant | E-mail | Identifiant Git (pseudo et e-mail des commits) |
 |---|---|---|---|---|---|
 | 1 | RAKOTOMALALA  | Henintsoa Kevin|4982 |kevinrakoto52@gmail.com |KevinHH kevinrakoto52@gmail.com |
-| 2 |RAMANANTSOA |Tokiniaina Eric Samoelina |4956 |tokiniainasam03@gmail.com | tokiniainasam tokiniainasam03@gmail.com |
+| 2 |RAMANANTSOA |Tokiniaina Eric Samoelina |4956 |tokiniainasam@icloud.com | tokiniainas tokiniainasam@icloud.com |
 
 > L'identifiant Git doit correspondre aux auteurs des commits (`git config user.name` et `git config user.email`). Chaque membre fait ses propres commits depuis son compte.
 
@@ -52,7 +54,9 @@ Une entrée par séance de travail et par personne. Écrire l'entrée au moment 
 | Date | Début | Fin | Auteur | Étape | Travail réalisé | Fichiers touchés | Commit(s) | Résultat (OK, partiel, bloqué) |
 |---|---|---|---|---|---|---|---|---|
 | 15/12/2026| 14:47| 15:50| Tokiniaina RAMANANTSOA| 0|Installation FlightPHP, layout, header, footer, chemins `/assets` | app/partials/footer.php et header.php /home.php /layout.php public/index.php|etape 0 | OK |
-| 15/12/2026| 15:11|16:11 |RAKOTOMALALA Henintsoa Kevin | 1|Jeu de données |public/index,/partielsheader,/sql/schema,data/shop.db| | |
+| 15/12/2026| 15:11|16:11 |RAKOTOMALALA Henintsoa Kevin | 1|Jeu de données |public/index,/partielsheader,/sql/schema,data/shop.db|[etap-1]|OK |
+
+| 15/12/2026| 16:00|16:35 |RAKOTOMALALA Henintsoa Kevin | 2|Produits|/models/categorie,produit, sql/schema|[etap-1]|OK |
 | | | | | | | | | |
 
 ---
@@ -90,18 +94,19 @@ Un bloc par prompt. Copier le modèle.
 
 ### Prompt n° 2
 
-- **Date et heure :**
-- **Auteur :**
-- **Outil et modèle :**
-- **Étape concernée :**
-- **Objectif visé :**
+- **Date et heure :*16:11*
+- **Auteur :*RAKOTOMALALA Henintsoa Kevin*
+- **Outil et modèle :*Gemini*
+- **Étape concernée :*etap-2*
+- **Objectif visé :*Créer des donées rapidement*
 
 **Prompt envoyé :**
 
-```text
+```Donnez des donnez dans produits(id,nom,pris,description,note,photo,categorie_id)
 ```
 
-**Réponse de l'IA (résumé) :**
+**Réponse de l'IA (résumé) :*
+Voici le bloc INSERT avec les premières données (Classic Spring, Air Force 1 X, Love Nana 20, etc.) :*
 
 > ...
 
@@ -122,7 +127,9 @@ Un bloc par prompt. Copier le modèle.
 | 2 | | | | |
 
 ---
-
+tokiniainasam
+tokiniainasam
+tokiniainasam
 ## 5. Difficultés rencontrées
 
 | Date | Auteur | Étape | Problème (message d'erreur exact) | Cause trouvée | Solution appliquée | Source utilisée (cours, documentation, IA, camarade) |
@@ -136,6 +143,8 @@ Un bloc par prompt. Copier le modèle.
 ### Contribution de chaque membre
 
 Coller ici le résultat de la commande suivante, exécutée à la fin du TD :
+     6  KevinHH <kevinrakoto52@gmail.com>
+     3  tokiniainas <tokiniainsam@icloud.com>
 
 ```text
 git shortlog -sne --all
